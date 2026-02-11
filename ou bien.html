@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Prix Aléatoire Gros</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+      background: #f9f9f9;
+      padding: 20px;
+    }
+    h1 {
+      margin-bottom: 50px;
+      font-size: 4rem;
+      color: #222;
+    }
+    button {
+      background-color: cyan;
+      border: none;
+      padding: 25px 60px;
+      font-size: 2.5rem;
+      border-radius: 12px;
+      cursor: pointer;
+      color: black;
+      font-weight: bold;
+      transition: background-color 0.3s ease;
+    }
+    button:hover {
+      background-color: #00bcd4;
+    }
+    #result {
+      margin-top: 50px;
+      font-size: 4rem;
+      font-weight: bold;
+      color: #222;
+      min-height: 4.5rem;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Prix aléatoire</h1>
+
+  <button id="randomBtn">Aléatoire</button>
+
+  <div id="result"></div>
+
+  <script>
+    const choices = ["rien", "gratuit", "+1000", "-1000", "×2", "÷2", "rien", "gratuit", "+1000", "-1000", "×2", "÷2"];
+    const resultDiv = document.getElementById('result');
+    document.getElementById('randomBtn').addEventListener('click', () => {
+      const index = Math.floor(Math.random() * choices.length);
+      resultDiv.textContent = "Résultat : " + choices[index];
+    });
+  </script>
+
+</body>
+</html>

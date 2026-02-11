@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Carte Gage Assis</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: #fff5e6;
+      font-family: Arial, sans-serif;
+    }
+
+    h1 {
+      font-size: 3rem;
+      margin-bottom: 40px;
+      color: #ff4500;
+      text-shadow: 1px 1px #aaa;
+    }
+
+    .gage-btn {
+      background: #ff8c00;
+      border: 4px solid #ff4500;
+      border-radius: 20px;
+      padding: 40px 70px;
+      font-size: 2.5rem;
+      font-weight: bold;
+      cursor: pointer;
+      box-shadow: 6px 6px 0 #ff4500;
+      color: white;
+      transition: transform 0.2s, background 0.3s;
+    }
+
+    .gage-btn:hover {
+      transform: scale(1.1);
+      background: #ffa500;
+    }
+
+    .card {
+      margin-top: 50px;
+      width: 90%;
+      max-width: 500px;
+      background: #fff8dc;
+      border: 4px solid #ff4500;
+      border-radius: 25px;
+      padding: 35px;
+      font-size: 2rem;
+      font-weight: bold;
+      text-align: center;
+      box-shadow: 6px 6px 0 #ff4500;
+      display: none;
+      animation: bounce 0.5s;
+    }
+
+    @keyframes bounce {
+      0% { transform: translateY(-50px); opacity: 0; }
+      50% { transform: translateY(10px); opacity: 1; }
+      100% { transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Carte Gage Assis</h1>
+
+  <button class="gage-btn" id="gageBtn">TIRER UN GAGE</button>
+
+  <div class="card" id="gageCard"></div>
+
+  <script>
+    const gages = [
+      "Tape trois fois sur la table 🖐",
+      "Fais un bruit d’animal 🐵",
+      "Chante ‘Joyeux anniversaire’ 🎵",
+      "Imite ton voisin pendant 10 secondes 😆",
+      "Montre un visage étonné 😲",
+      "Mime un personnage célèbre 🤠",
+      "Fais 5 claquements de mains 👏",
+      "Raconte une blague courte 😂",
+      "Fait un sourrir bizzar",
+      "mime un sentiment" ,
+      "Montre ta meilleure pose de yoga assis 🧘",
+  "Tape dans tes mains en rythme 3 fois 👐",
+  "Imite un robot 🤖",
+  "Fais semblant de conduire une voiture 🚗",
+  "Montre ton sourire le plus large 😁",
+  "Fais un bruit de moteur 🚀",
+  "Chante la première ligne d’une chanson connue 🎶",
+  "Mime un super-héros assis 🦸",
+  "Fais un “high five” imaginaire ✋",
+  "Raconte ton plat préféré 🍕",
+  "Fais semblant de lire un livre invisible 📖",
+  "Mime un animal marin 🐙",
+  "Tape doucement sur tes jambes 5 fois 👏",
+  "Fais un “air guitar” assis 🎸",
+  "Montre ton geste de victoire ✌️",
+  "Imite un extraterrestre 👽",
+  "Fais un bruit de pluie 🌧️",
+  "Mime un danseur célèbre 💃",
+  "Montre ton meilleur mouvement de bras 👐",
+  "Fais semblant de manger un gâteau invisible 🍰"
+    ];
+
+    const btn = document.getElementById("gageBtn");
+    const card = document.getElementById("gageCard");
+
+    btn.addEventListener("click", () => {
+      const i = Math.floor(Math.random() * gages.length);
+      card.textContent = gages[i];
+      card.style.display = "block";
+    });
+  </script>
+
+</body>
+</html>
